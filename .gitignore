@@ -1,0 +1,5 @@
+*.aof
+*.exe
+minikv-asan
+minikv-poll
+__pycache__/
