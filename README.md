@@ -11,7 +11,7 @@ You need only **Python 3** (for the tests and the small client). Get it from the
 **Option A: use the ready-made executables** in `prebuilt\`:
 
 ```bat
-prebuilt\minikv.exe 6379 data.aof
+prebuilt\minikv.exe 6380 data.aof
 ```
 
 Leave that window open (Ctrl+C stops it). If Windows Defender SmartScreen warns about an unsigned program, choose
@@ -19,8 +19,8 @@ Leave that window open (Ctrl+C stops it). If Windows Defender SmartScreen warns 
 
 ```bat
 python cli.py                      :: interactive prompt
-python cli.py 6379 SET name ayush  :: or one command
-python cli.py 6379 GET name
+python cli.py 6380 SET name ayush  :: or one command
+python cli.py 6380 GET name
 ```
 
 **Option B: build it yourself** (recommended, so you know exactly what you run). Download **w64devkit** (a portable GCC for Windows:
@@ -44,9 +44,9 @@ python tests\test_minikv.py prebuilt\minikv.exe    :: if you use the ready-made 
 **Benchmark** (two windows):
 
 ```bat
-minikv.exe 6379 none                :: (use prebuilt\minikv.exe and prebuilt\bench.exe for Option A)
-bench.exe 6379 200000 50 1          :: port, requests, connections, pipeline depth
-bench.exe 6379 400000 50 16
+minikv.exe 6380 none                :: (use prebuilt\minikv.exe and prebuilt\bench.exe for Option A)
+bench.exe 6380 200000 50 1          :: port, requests, connections, pipeline depth
+bench.exe 6380 400000 50 16
 ```
 
 ## Quick start on Linux
